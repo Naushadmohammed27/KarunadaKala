@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Karunada-Kala</string>
+    <string name="app_tagline">Karnataka\'s Directory of Pride</string>
+    <string name="splash_subtitle">Preserving Karnataka\'s Living Heritage</string>
+
+    <!-- Nav Labels -->
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_events">Events</string>
+    <string name="nav_learn">Learn</string>
+
+    <!-- Home -->
+    <string name="search_hint">Search arts, artisans, workshops…</string>
+    <string name="art_form_explorer">Art Form Explorer</string>
+    <string name="nearby_artisans">Nearby Artisans</string>
+    <string name="upcoming_events">Upcoming Events</string>
+    <string name="see_all">See all</string>
+    <string name="view_map">View map</string>
+
+    <!-- Learn -->
+    <string name="learn_title">Workshop Sign-up</string>
+    <string name="learn_subtitle">Register interest in a Guru-Shishya workshop. We\'ll connect you with a master artisan near you.</string>
+    <string name="submit_interest">Submit Interest</string>
+    <string name="success_title">Namaskara! 🙏</string>
+    <string name="success_msg">Your interest has been registered. A Guru-Shishya coordinator will contact you within 48 hours.</string>
+    <string name="register_another">Register Another</string>
+    <string name="call">Call</string>
+    <string name="gi_tagged">✓ GI Tagged</string>
+
+    <!-- Auth -->
+    <string name="login">Login</string>
+    <string name="signup">Sign Up</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="new_user_signup">New User? Sign Up</string>
+    <string name="existing_user_login">Existing User? Login</string>
+    <string name="create_account">Create Account</string>
+    <string name="logo_desc">Karunada Kala Premium Logo</string>
+    <string name="bringing_art_to_life">Bringing Art to Life</string>
+</resources>

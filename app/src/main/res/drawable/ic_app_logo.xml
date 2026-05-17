@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- Outer Circle -->
+    <path
+        android:fillColor="@color/karnataka_yellow"
+        android:pathData="M50,50m-45,0a45,45 0,1 1,90 0a45,45 0,1 1,-90 0" />
+    <!-- Inner Red accent -->
+    <path
+        android:fillColor="@color/karnataka_red"
+        android:pathData="M50,50m-38,0a38,38 0,1 1,76 0a38,38 0,1 1,-76 0" />
+    <!-- Theater Mask / Art Symbol stylized -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M50,25c-15,0 -22,10 -22,20s7,25 22,35c15,-10 22,-25 22,-35S65,25 50,25zM40,45c-2,0 -4,-2 -4,-4s2,-4 4,-4s4,2 4,4S42,45 40,45zM60,45c-2,0 -4,-2 -4,-4s2,-4 4,-4s4,2 4,4S62,45 60,45zM50,70c-5,0 -10,-3 -10,-8h20C60,67 55,70 50,70z" />
+</vector>

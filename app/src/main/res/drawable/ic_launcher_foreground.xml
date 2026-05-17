@@ -1,0 +1,11 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Theater Mask stylized for Launcher Icon -->
+    <!-- Centered within the safe zone (72x72) -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M54,28c-12,0 -18,8 -18,16s6,20 18,28c12,-8 18,-20 18,-28S66,28 54,28zM46,44c-1.6,0 -3.2,-1.6 -3.2,-3.2s1.6,-3.2 3.2,-3.2s3.2,1.6 3.2,3.2S47.6,44 46,44zM62,44c-1.6,0 -3.2,-1.6 -3.2,-3.2s1.6,-3.2 3.2,-3.2s3.2,1.6 3.2,3.2S63.6,44 62,44zM54,64c-4,0 -8,-2.4 -8,-6.4h16C62,61.6 58,64 54,64z" />
+</vector>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Karnataka Flag Colors -->
+    <color name="karnataka_red">#CC0000</color>
+    <color name="karnataka_yellow">#F5A623</color>
+    <color name="karnataka_yellow_light">#FFF3CC</color>
+    <color name="karnataka_red_light">#FFE5E5</color>
+
+    <!-- Semantic -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#666666</color>
+    <color name="background">#F5F5F5</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="green_light">#E8F5E9</color>
+    <color name="green_dark">#2E7D32</color>
+    <color name="gi_green">#1B5E20</color>
+
+    <!-- Nav -->
+    <color name="nav_active">#CC0000</color>
+    <color name="nav_inactive">#999999</color>
+</resources>

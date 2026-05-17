@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/karnataka_red"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="32dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🎭"
+        android:textSize="80sp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="ಕರುನಾಡ-ಕಲಾ"
+        android:textColor="@color/white"
+        android:textSize="36sp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Karunada-Kala"
+        android:textColor="#FFCCCC"
+        android:textSize="18sp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Karnataka's Directory of Pride"
+        android:textColor="@color/karnataka_yellow"
+        android:textSize="14sp"/>
+
+    <!-- Loader bar background -->
+    <FrameLayout
+        android:layout_width="240dp"
+        android:layout_height="4dp"
+        android:layout_marginTop="48dp"
+        android:background="#55FFFFFF"
+        android:clipChildren="true">
+
+        <View
+            android:id="@+id/loaderBar"
+            android:layout_width="240dp"
+            android:layout_height="4dp"
+            android:background="@color/karnataka_yellow"
+            android:scaleX="0"
+            android:transformPivotX="0dp"/>
+    </FrameLayout>
+
+    <!-- Bottom text pushed to bottom -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="80dp"
+        android:text="Preserving Karnataka's Living Heritage"
+        android:textColor="#AAFFFFFF"
+        android:textSize="12sp"/>
+
+</LinearLayout>

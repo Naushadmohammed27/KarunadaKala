@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/ivEventImage"
+            android:layout_width="match_parent"
+            android:layout_height="140dp"
+            android:scaleType="centerCrop"
+            android:background="#EEEEEE"
+            android:contentDescription="Event Cover"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <!-- Date Box -->
+                <LinearLayout
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:background="@drawable/date_box_bg"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <TextView android:id="@+id/tvDay"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:textColor="@color/white" android:textSize="18sp" android:textStyle="bold"/>
+                    <TextView android:id="@+id/tvMonth"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:textColor="#FFCCCC" android:textSize="11sp"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:gravity="center_vertical" android:orientation="horizontal">
+                        <TextView android:id="@+id/tvEventEmoji"
+                            android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:textSize="18sp"/>
+                        <TextView android:id="@+id/tvEventName"
+                            android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_marginStart="4dp" android:layout_weight="1"
+                            android:textColor="@color/text_primary" android:textSize="14sp" android:textStyle="bold"/>
+                    </LinearLayout>
+
+                    <TextView android:id="@+id/tvEventVenue"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:textColor="@color/text_secondary" android:textSize="12sp"/>
+                    <TextView android:id="@+id/tvEventTime"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:textColor="@color/text_secondary" android:textSize="12sp"/>
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:gravity="end">
+                    <TextView android:id="@+id/tvPrice"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:paddingStart="8dp" android:paddingEnd="8dp"
+                        android:paddingTop="4dp" android:paddingBottom="4dp"
+                        android:textColor="@color/white" android:textSize="12sp" android:textStyle="bold"/>
+                    <TextView android:id="@+id/tvEventType"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:textColor="@color/text_secondary" android:textSize="11sp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView android:id="@+id/tvEventDesc"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:textColor="@color/text_secondary" android:textSize="12sp"/>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

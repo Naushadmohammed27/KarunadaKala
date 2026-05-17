@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp"
+    app:cardCornerRadius="10dp"
+    app:cardElevation="2dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="14dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView android:id="@+id/tvEmoji"
+                android:layout_width="44dp" android:layout_height="44dp"
+                android:gravity="center" android:textSize="26sp"/>
+
+            <LinearLayout
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_marginStart="10dp" android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView android:id="@+id/tvName"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="@color/text_primary" android:textSize="14sp" android:textStyle="bold"/>
+                <TextView android:id="@+id/tvArt"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="@color/karnataka_red" android:textSize="12sp"/>
+                <TextView android:id="@+id/tvDistrict"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="@color/text_secondary" android:textSize="11sp"/>
+            </LinearLayout>
+
+            <Button android:id="@+id/btnCall"
+                android:layout_width="wrap_content" android:layout_height="36dp"
+                android:backgroundTint="@color/karnataka_red"
+                android:text="📞 Call" android:textColor="@color/white" android:textSize="12sp"/>
+        </LinearLayout>
+
+        <TextView android:id="@+id/tvDesc"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textColor="@color/text_secondary" android:textSize="12sp"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:gravity="center_vertical" android:orientation="horizontal">
+
+            <TextView android:id="@+id/tvType"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textColor="@color/text_secondary" android:textSize="12sp"/>
+
+            <TextView android:id="@+id/tvGiTag"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="✓ GI Tagged"
+                android:textColor="@color/gi_green" android:textSize="11sp" android:textStyle="bold"
+                android:visibility="gone"/>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

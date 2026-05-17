@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.karunadakala.ui.home.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_home_to_artDetail"
+            app:destination="@id/navigation_art_detail"/>
+        <action
+            android:id="@+id/action_home_to_notifications"
+            app:destination="@id/navigation_notifications"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_explore"
+        android:name="com.karunadakala.ui.explore.ExploreFragment"
+        android:label="Explore"
+        tools:layout="@layout/fragment_explore">
+        <argument
+            android:name="search_query"
+            app:argType="string"
+            android:defaultValue=""/>
+        <action
+            android:id="@+id/action_explore_to_artDetail"
+            app:destination="@id/navigation_art_detail"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_map"
+        android:name="com.karunadakala.ui.map.MapFragment"
+        android:label="Artisan Map"
+        tools:layout="@layout/fragment_map"/>
+
+    <fragment
+        android:id="@+id/navigation_events"
+        android:name="com.karunadakala.ui.events.EventsFragment"
+        android:label="Events"
+        tools:layout="@layout/fragment_events"/>
+
+    <fragment
+        android:id="@+id/navigation_learn"
+        android:name="com.karunadakala.ui.learn.LearnFragment"
+        android:label="Learn"
+        tools:layout="@layout/fragment_learn"/>
+
+    <fragment
+        android:id="@+id/navigation_art_detail"
+        android:name="com.karunadakala.ui.artdetail.ArtDetailFragment"
+        android:label="Art Detail"
+        tools:layout="@layout/fragment_art_detail">
+        <argument
+            android:name="art_id"
+            app:argType="string"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_notifications"
+        android:name="com.karunadakala.ui.NotificationsFragment"
+        android:label="Notifications"
+        tools:layout="@layout/fragment_notifications"/>
+
+</navigation>

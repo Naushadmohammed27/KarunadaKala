@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/karnataka_red"
+        android:gravity="center_vertical"
+        android:paddingStart="8dp">
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:text="← Back"
+            android:textColor="@color/white"/>
+
+        <TextView
+            android:id="@+id/tvArtName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:textColor="@color/white"
+            android:textSize="17sp"
+            android:textStyle="bold"/>
+
+        <View android:layout_width="80dp" android:layout_height="1dp"/>
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView android:id="@+id/tvEmoji"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center" android:textSize="72sp"/>
+
+            <TextView
+                android:id="@+id/tvArtNameDetail"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center" android:layout_marginTop="8dp"
+                android:textColor="@color/text_primary" android:textSize="22sp" android:textStyle="bold"/>
+
+            <TextView android:id="@+id/tvCategory"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_gravity="center" android:layout_marginTop="6dp"
+                android:paddingStart="12dp" android:paddingEnd="12dp"
+                android:paddingTop="4dp" android:paddingBottom="4dp"
+                android:background="@drawable/category_badge_bg"
+                android:textColor="@color/karnataka_red" android:textSize="12sp"/>
+
+            <TextView android:id="@+id/tvGiTag"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_gravity="center" android:layout_marginTop="6dp"
+                android:paddingStart="12dp" android:paddingEnd="12dp"
+                android:paddingTop="4dp" android:paddingBottom="4dp"
+                android:textColor="@color/gi_green" android:textSize="12sp" android:textStyle="bold"
+                android:visibility="gone"/>
+
+            <TextView android:id="@+id/tvRegion"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="10dp" android:gravity="center"
+                android:textColor="@color/text_secondary" android:textSize="13sp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="20dp" android:text="About"
+                android:textColor="@color/karnataka_red" android:textSize="16sp" android:textStyle="bold"/>
+
+            <TextView android:id="@+id/tvFullDesc"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="6dp" android:lineSpacingMultiplier="1.5"
+                android:textColor="@color/text_primary" android:textSize="14sp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="20dp" android:text="History"
+                android:textColor="@color/karnataka_red" android:textSize="16sp" android:textStyle="bold"/>
+
+            <TextView android:id="@+id/tvHistory"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="6dp" android:lineSpacingMultiplier="1.5"
+                android:textColor="@color/text_primary" android:textSize="14sp"/>
+
+            <androidx.cardview.widget.CardView
+                xmlns:app="http://schemas.android.com/apk/res-auto"
+                android:layout_width="match_parent" android:layout_height="60dp"
+                android:layout_marginTop="20dp" android:layout_marginBottom="16dp"
+                app:cardBackgroundColor="#1A1A1A" app:cardCornerRadius="10dp">
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:gravity="center_vertical" android:orientation="horizontal" android:padding="12dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="▶" android:textColor="@color/karnataka_red" android:textSize="24sp"/>
+                    <TextView android:id="@+id/tvVideoTitle"
+                        android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp" android:layout_weight="1"
+                        android:textColor="@color/white" android:textSize="13sp"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
